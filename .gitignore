@@ -1,0 +1,18 @@
+# Commercial fonts: never commit
+*.otf
+*.woff
+*.woff2
+refaq-reports/assets/fonts/*.ttf
+
+# Generated reports and staff data
+/out/
+/data/
+*.docx
+*.pptx
+*.pdf
+*.skill
+
+__pycache__/
+*.pyc
+.DS_Store
+.env
